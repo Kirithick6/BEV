@@ -1,0 +1,9 @@
+# Credentials (hardcoded DB passwords) - keep out of source control
+con.php
+dbconAdmin.php
+DBProcess/DBConnection.php
+
+# Runtime logs and uploaded/temporary user files
+uploadFile/logs/
+tempImage/
+ImageDownload/
